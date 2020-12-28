@@ -1,8 +1,10 @@
+# Chat
+
 # Identity
 
 # Dashboard
 
-# Photogallery
+# Photo Gallery
 
 # Billing
 

@@ -11,3 +11,5 @@
 # Client Management
 
 # Search
+
+# Quotes

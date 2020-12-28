@@ -1,0 +1,1 @@
+Replace SQL Server with Cosmos Db to store events.
